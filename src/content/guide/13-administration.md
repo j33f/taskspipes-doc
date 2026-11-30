@@ -11,7 +11,9 @@ vouches for can be one. They find **Administration** in the account menu.
 
 The **Accounts** tab lists every account — kind, Outline server, last sign-in, state — and can **disable** one: its
 sessions and open pages are closed at once, it can no longer sign in, its tasks and history stay. It can be enabled
-again. An administrator cannot disable themselves or another administrator.
+again. An administrator cannot disable themselves or another administrator. Outline accounts suspended or removed in
+Outline are disabled on their own (*Disabled: suspended in Outline*) and come back once active there again; an account
+an administrator disabled stays disabled.
 
 ## Settings
 

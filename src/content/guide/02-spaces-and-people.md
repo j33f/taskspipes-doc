@@ -12,7 +12,9 @@ least one admin. Team admins manage the team's name, members, roles and deletion
 ## Outline colleagues
 
 Once TasksPipes is connected to Outline, everyone in the Outline workspace is there straight away, imported at the
-first sign-in. Colleagues who have not signed in to TasksPipes yet show greyed out: they get no task, join no team and
+first sign-in, then kept up to date every 10 minutes: a name, e-mail or avatar changed in Outline changes here, and an
+account suspended or removed in Outline is disabled here — shown to nobody, signed out — until it is active in Outline
+again. Colleagues who have not signed in to TasksPipes yet show greyed out: they get no task, join no team and
 get no e-mail until they sign in once. **Invite** them from the sidebar or their page: they get an e-mail asking them
 to sign in with their Outline account, or, when the instance sends no e-mail, the link to give them is copied.
 
