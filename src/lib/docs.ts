@@ -44,6 +44,8 @@ export interface Page {
   headings: Heading[];
   /** Plain text, for the search. */
   text: string;
+  /** The page's Markdown, without its front matter. */
+  markdown: string;
   /** Source file, for "Edit this page". */
   file: string;
   order: number;
@@ -106,7 +108,7 @@ function load(): Page[] {
       section, slug, order: Number(order), file: file.replace(/^\//, ""),
       path: base,
       title: meta.title ?? name, description: meta.description ?? "",
-      html, headings,
+      html, headings, markdown: body.trim(),
       text: body.replace(/```[\s\S]*?```/g, " ").replace(/[#*`>|_[\]()-]/g, " ").replace(/\s+/g, " ").trim(),
     });
   }
@@ -120,6 +122,16 @@ export function ordered(): Page[] {
   const home = PAGES.filter((p) => !p.section);
   const rest = Object.keys(SECTIONS).flatMap((s) => PAGES.filter((p) => p.section === s).sort((a, b) => a.order - b.order));
   return [...home, ...rest];
+}
+
+/** Where a page's Markdown is served: "/guide/pipes.md", "/index.md" for the home page. */
+export const markdownPath = (p: Page) => (p.path === "/" ? "/index.md" : `${p.path}.md`);
+
+/** A page as a standalone Markdown document, for AI assistants: title, description, source, and links made absolute. */
+export function pageMarkdown(p: Page): string {
+  const body = p.markdown.replace(/\]\((\/[^)\s]*)/g, (_, href: string) => `](${DOC_URL}${href}`);
+  const lead = p.description ? `> ${p.description}\n\n` : "";
+  return `# ${p.title}\n\n${lead}Source: ${DOC_URL}${p.path}\n\n${body}\n`;
 }
 
 export const pageAt = (path: string) => PAGES.find((p) => p.path === path) ?? null;
