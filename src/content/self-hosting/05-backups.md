@@ -224,7 +224,7 @@ The same, by hand:
 3. On the new server, install from it — the passphrase is asked when the backup is encrypted:
 
    ```shell
-   curl -fsSL https://raw.githubusercontent.com/j33f/TasksPipes/main/scripts/install.sh | sudo bash -s -- \
+   curl -fsSL https://taskspipes.com/install.sh | sudo bash -s -- \
      --restore /tmp/taskspipes-backup-….tar.gz.gpg
    ```
 
@@ -236,7 +236,7 @@ The same, by hand:
 With a copy on S3-compatible storage, a new server starts from the latest backup there:
 
 ```shell
-curl -fsSL https://raw.githubusercontent.com/j33f/TasksPipes/main/scripts/install.sh | sudo bash -s -- \
+curl -fsSL https://taskspipes.com/install.sh | sudo bash -s -- \
   --restore s3:latest
 ```
 

@@ -16,7 +16,7 @@ TasksPipes is a single Node.js container serving both the API and the web app, w
 ## Install in one command
 
 ```shell
-curl -fsSL https://raw.githubusercontent.com/j33f/TasksPipes/main/scripts/install.sh | sudo bash
+curl -fsSL https://taskspipes.com/install.sh | sudo bash
 ```
 
 The installer ([read it first](https://github.com/j33f/TasksPipes/blob/main/scripts/install.sh) if you like):
@@ -38,7 +38,7 @@ Then open the address, sign in with the administrator's e-mail and finish in **A
 Outline OAuth, sign-in…). Running the installer again keeps the configuration. Without questions:
 
 ```shell
-curl -fsSL https://raw.githubusercontent.com/j33f/TasksPipes/main/scripts/install.sh | sudo bash -s -- --yes \
+curl -fsSL https://taskspipes.com/install.sh | sudo bash -s -- --yes \
   --domain tasks.example.com --admin-email admin@example.com --proxy caddy --updates auto
 ```
 
