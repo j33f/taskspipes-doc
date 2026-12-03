@@ -9,6 +9,10 @@ Everyone has a **personal space**; the personal spaces of the people you can see
 created by picking their members. Governance is shared by promoting other members to *admin*; a team always keeps at
 least one admin. Team admins manage the team's name, members, roles and deletion.
 
+A team has an **icon and a colour**, as pipes do: an icon (the same choices) or an emoji, shown on the team's colour —
+or the first letter of its name without one. Its admins change them from the team's avatar, at the top of its page,
+or in its settings.
+
 ## Outline colleagues
 
 Once TasksPipes is connected to Outline, everyone in the Outline workspace is there straight away, imported at the

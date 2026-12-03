@@ -13,6 +13,22 @@ lead time (creation to done) and the time it was worked on. It is computed from 
 *Reports* on a pipe shows, for any day (from the day before at the report hour to that day at the report hour): tasks
 new in the pipe, started, done, blocked, dropped, and those still in progress or blocked at the end.
 
+## My daily report
+
+**Settings › My daily report** gives what *you* did during a day, across every pipe, grouped by team (or personal
+space) then by pipe: tasks created or accepted, started, done, blocked, dropped, and those you worked on still in
+progress or blocked at the end. What your [AI agent](/integrations/ai-agents) did for you over MCP is marked
+**via AI**, and the summary counts both. *See my report* opens on the day in progress; any other day can be picked.
+
+Choose where it goes, every day at the report hour when you did something:
+
+- **by e-mail**;
+- and/or **to an address of yours**: signed JSON, or a message for a Slack, Mattermost, Microsoft Teams or Discord
+  channel — see [Webhooks](/integrations/webhooks#my-daily-report). *Test* sends it at once, and the settings show how
+  the last sending went.
+
+Confidential pipes stay in the app: an address only gets how many of their tasks moved.
+
 ## Weekly time
 
 Development and R&D pipes also get a weekly report, over a week ending on Friday: the time tasks spent in progress and
