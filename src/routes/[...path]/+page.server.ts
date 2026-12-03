@@ -13,7 +13,7 @@ export function load({ params }: { params: { path: string } }) {
   const i = list.indexOf(page);
   const link = (p: (typeof list)[number] | undefined) => (p ? { path: p.path, title: p.title } : null);
   return {
-    page: { ...page, text: undefined },
+    page: { ...page, text: undefined, markdown: undefined },
     previous: link(list[i - 1]),
     next: link(list[i + 1]),
   };
