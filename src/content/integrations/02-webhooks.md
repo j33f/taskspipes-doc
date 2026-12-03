@@ -29,6 +29,34 @@ from the channel's *Integrations › Webhooks*). Each event becomes a short mess
 moved TP-12 “Quote” to Done* — comments quoted up to 300 characters, in the webhook's language. Discord messages never
 ping anyone, even when a title or a comment says @everyone.
 
+## My daily report
+
+Each person can also have their [daily report](/guide/reports#my-daily-report) posted to an address of theirs
+(*Settings › My daily report*), in the same formats. As signed JSON, its event is `report.daily`, with the same
+headers and its own secret (shown in the settings, renewed on demand):
+
+```json
+{
+  "event": "report.daily",
+  "day": "2026-12-03",
+  "counts": { "self": 6, "agent": 2 },
+  "groups": [
+    {
+      "space": { "name": "Ops", "kind": "team", "mine": false },
+      "pipe": { "name": "Runbook", "url": "https://tasks.example.com/pipes/…" },
+      "sections": {
+        "done": [{ "key": "TP-12", "title": "Rotate the keys", "url": "…", "stage": "termine", "viaAgent": false }],
+        "started": [{ "key": "TP-14", "title": "Draft the postmortem", "url": "…", "stage": "en_cours", "viaAgent": true }]
+      }
+    }
+  ],
+  "confidentialTasks": 1
+}
+```
+
+Sections are `created`, `started`, `done`, `blocked`, `dropped`, `inProgress` and `stillBlocked`; `viaAgent` marks
+what the person's AI agent did over MCP. It is sent once, without retries: *Test* in the settings tries the address.
+
 ## Limits
 
 - Addresses on internal networks are refused (the instance's `WEBHOOK_ALLOW_PRIVATE` lifts it).
