@@ -18,8 +18,11 @@
 		Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; frame-ancestors 'none'"
 		-Server
 	}
-	# Each page also as Markdown, for AI assistants.
-	@markdown path *.md
+	# Each page also as Markdown, for AI assistants (existing files only: a missing one gets the HTML 404 page).
+	@markdown {
+		path *.md
+		file
+	}
 	header @markdown Content-Type "text/markdown; charset=utf-8"
 	@immutable path /_app/immutable/*
 	header @immutable Cache-Control "public, max-age=31536000, immutable"
