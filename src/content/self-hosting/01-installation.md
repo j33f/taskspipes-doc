@@ -95,7 +95,7 @@ must be reached through the proxy alone.
 ## Updates
 
 Every hour the server looks for a new release on GitHub. The administrators are told once, by e-mail and on their
-devices, and **About** shows the new version to everyone with its release notes (turn it off in Administration ›
+devices — naming the instance by its `APP_URL`, for those who run several — and **About** shows the new version to everyone with its release notes (turn it off in Administration ›
 Settings › Updates, or `UPDATE_CHECK=false`). The database schema is upgraded at start-up.
 
 ### In one click
