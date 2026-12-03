@@ -29,6 +29,20 @@ Choose where it goes, every day at the report hour when you did something:
 
 Confidential pipes stay in the app: an address only gets how many of their tasks moved.
 
+### In Outline
+
+*Publish it in Outline* adds your report to [Outline](https://www.getoutline.com), with your own Outline account
+(*Connect with Outline*, or an API key), in a collection or under a document whose address you paste. Reports are
+filed by year, then quarter — `2026 › Q4` — and you choose the kind of document:
+
+- **one document per day of yours**: `2026-12-11-jeff-vial`;
+- **one document per day, shared** with everyone who publishes to the same place: `2026-12-11`, headed *Activity
+  report of 11 December 2026*. The first report of the day creates it; each next one is added below, as a section
+  under the person's name.
+
+Confidential pipes are left out altogether. If Outline refuses your account, publishing stops: the settings say so,
+and you get an e-mail.
+
 ## Weekly time
 
 Development and R&D pipes also get a weekly report, over a week ending on Friday: the time tasks spent in progress and
