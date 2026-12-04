@@ -23,9 +23,10 @@ progress or blocked at the end. What your [AI agent](/integrations/ai-agents) di
 
 ### Sum up my day
 
-Once an administrator has [connected an AI](/guide/administration#settings), **Sum up my day** asks it for a few
-sentences on the day shown: what you achieved, what is under way, what is blocked and may need you. It is asked only
-when you click (each summary is a call to the AI), and confidential pipes never reach it. A day with only confidential
+Once an administrator has [connected an AI](/guide/administration#settings), **Sum up my day** asks it for a summary
+of the day shown that a manager can read: a few factual bullets per pipe — what was achieved, what is under way, what
+is blocked — drawn from the tasks' titles and the start of their descriptions, your AI agent's work included. It is
+asked only when you click (each summary is a call to the AI), and confidential pipes never reach it. A day with only confidential
 pipes offers no summary. If the AI answers nothing, an error says so: a model that reasons first may spend all its
 tokens doing so; choose a lower effort or another model in the administration.
 
@@ -38,6 +39,9 @@ Choose where it goes, every day at the report hour when you did something:
 - and/or **to an address of yours**: signed JSON, or a message for a Slack, Mattermost, Microsoft Teams or Discord
   channel — see [Webhooks](/integrations/webhooks#my-daily-report). *Test* sends it at once, and the settings show how
   the last sending went.
+
+With an AI on your instance, the report sent by e-mail or to an address opens with that summary, then lists the
+tasks. If the AI fails, the report goes out all the same, without it.
 
 Confidential pipes stay in the app: an address only gets how many of their tasks moved.
 
