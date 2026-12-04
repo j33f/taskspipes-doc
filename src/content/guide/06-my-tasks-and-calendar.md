@@ -23,6 +23,9 @@ private.
 
 Beyond three tasks in progress, it suggests finishing one before starting another.
 
+Tasks handed to your [AI agent](/integrations/ai-agents) are the agent's to finish: Next action neither suggests nor
+counts them, and a note says how many it has.
+
 ## Calendar
 
 The **Calendar** page shows tasks with a due date, by **month** or **week**: your own tasks, or everything you see,
