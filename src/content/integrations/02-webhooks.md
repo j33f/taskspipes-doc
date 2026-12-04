@@ -40,6 +40,7 @@ headers and its own secret (shown in the settings, renewed on demand):
   "event": "report.daily",
   "day": "2026-12-03",
   "counts": { "self": 6, "agent": 2 },
+  "summary": "**Ops › Runbook**\n- Keys rotated after the incident\n- Postmortem being drafted",
   "groups": [
     {
       "space": { "name": "Ops", "kind": "team", "mine": false },
@@ -55,7 +56,8 @@ headers and its own secret (shown in the settings, renewed on demand):
 ```
 
 Sections are `created`, `started`, `done`, `blocked`, `dropped`, `inProgress` and `stillBlocked`; `viaAgent` marks
-what the person's AI agent did over MCP. It is sent once, without retries: *Test* in the settings tries the address.
+what the person's AI agent did over MCP. `summary` is the instance's AI summary in Markdown (never about confidential
+pipes), or `null` without an AI; chat messages open with it too. It is sent once, without retries: *Test* in the settings tries the address.
 
 ## Limits
 
