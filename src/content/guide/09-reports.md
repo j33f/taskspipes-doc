@@ -56,6 +56,7 @@ filed by year, then quarter — `2026 › Q4` — and you choose the kind of doc
   report of 11 December 2026*. The first report of the day creates it; each next one is added below, as a section
   under the person's name.
 
+With an AI on your instance, your section opens with the [summary](#sum-up-my-day), then lists the tasks.
 Confidential pipes are left out altogether. If Outline refuses your account, publishing stops: the settings say so,
 and you get an e-mail.
 
