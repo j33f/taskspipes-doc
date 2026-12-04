@@ -25,7 +25,9 @@ progress or blocked at the end. What your [AI agent](/integrations/ai-agents) di
 
 Once an administrator has [connected an AI](/guide/administration#settings), **Sum up my day** asks it for a few
 sentences on the day shown: what you achieved, what is under way, what is blocked and may need you. It is asked only
-when you click (each summary is a call to the AI), and confidential pipes never reach it.
+when you click (each summary is a call to the AI), and confidential pipes never reach it. A day with only confidential
+pipes offers no summary. If the AI answers nothing, an error says so: a model that reasons first may spend all its
+tokens doing so; choose a lower effort or another model in the administration.
 
 Without an AI on your instance, your [AI agent](/integrations/ai-agents) can do it: ask it to *"sum up my day"*. It
 reads the report with the `daily_report` tool — never confidential pipes, nor spaces you did not give it.
