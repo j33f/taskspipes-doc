@@ -15,10 +15,20 @@ new in the pipe, started, done, blocked, dropped, and those still in progress or
 
 ## My daily report
 
-**Settings › My daily report** gives what *you* did during a day, across every pipe, grouped by team (or personal
+The **My daily report** button of *My dashboard* and *My tasks* (or **Settings › My daily report**, *See my
+report*) gives what *you* did during a day, across every pipe, grouped by team (or personal
 space) then by pipe: tasks created or accepted, started, done, blocked, dropped, and those you worked on still in
 progress or blocked at the end. What your [AI agent](/integrations/ai-agents) did for you over MCP is marked
-**via AI**, and the summary counts both. *See my report* opens on the day in progress; any other day can be picked.
+**via AI**, and the summary counts both. The report opens on the day in progress; any other day can be picked.
+
+### Sum up my day
+
+Once an administrator has [connected an AI](/guide/administration#settings), **Sum up my day** asks it for a few
+sentences on the day shown: what you achieved, what is under way, what is blocked and may need you. It is asked only
+when you click (each summary is a call to the AI), and confidential pipes never reach it.
+
+Without an AI on your instance, your [AI agent](/integrations/ai-agents) can do it: ask it to *"sum up my day"*. It
+reads the report with the `daily_report` tool — never confidential pipes, nor spaces you did not give it.
 
 Choose where it goes, every day at the report hour when you did something:
 
