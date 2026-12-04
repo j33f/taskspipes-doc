@@ -70,6 +70,7 @@ can read this documentation, as shipped with the instance's version, to learn ho
 | `get_pipe` | A pipe: its columns (with their status), the task types it offers and their fields, its tasks | — |
 | `my_tasks` | Your tasks still to do | — |
 | `agent_tasks` | The tasks you handed to the agent ("<your name> (MCP)"), still to do | — |
+| `daily_report` | Your daily report for a day (the day in progress by default), to sum it up: what you did, by place, never confidential pipes nor spaces you did not give it | — |
 | `search_tasks` | Search the tasks you can see | — |
 | `get_task` | A task with its column, owner, description, labels, field values, sub-tasks, dependencies, files and history | — |
 | `list_time_entries` | The time logged on a task | — |

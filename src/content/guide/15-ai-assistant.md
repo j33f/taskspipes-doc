@@ -132,6 +132,7 @@ Ask in plain words. The assistant picks the tools it needs:
 | "Log 30 minutes on TP-42" | `log_time` (*Log my time*) |
 | "Split TP-42 into steps, and check the first one" | `add_subtasks`, `update_subtask` (*Create and change tasks*) |
 | "Work on the tasks assigned to you" | `agent_tasks` |
+| "Sum up my day", "What did I do yesterday?" | `daily_report` |
 | "Create a Hiring pipe in the team space" | `create_pipe` (*Create and move pipes in my spaces*) |
 | "Move my Side project pipe to the Product team" | `move_pipe` (*Create and move pipes in my spaces*) |
 | "Make a pipe type for my recruitment, with a Candidate task type" | `create_task_type`, `create_pipe_type` (*Create and change my models*) |
