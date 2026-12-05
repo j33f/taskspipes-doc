@@ -29,6 +29,7 @@ Once an administrator has [connected an AI](/guide/administration#settings), a t
 whoever may edit it — not in confidential or team-reserved pipes. The assistant reads the title, description,
 fields, sub-tasks and last 40 comments, and proposes a clearer **title**, a complete **description** and values for
 the **fields** of the task's type (never people or files). It does not invent facts: what is missing goes in a note.
+When the task clearly is of another kind, it proposes another **type** among those of its pipe — then no fields.
 
 The proposal shows next to what is there. Tick what to keep, then **Apply** — one change, in the history as usual —
 or **Ask again**. Nothing changes until then.
@@ -37,6 +38,11 @@ or **Ask again**. Nothing changes until then.
 guesses, **Other** (free text) and **Let's discuss it** — a short discussion with the assistant about the task. Then
 **Complete the task with my answers**: a new proposal uses what you answered and discussed, shown and applied the same
 way. Answers and discussion stay in that window.
+
+**Rephrase**, under a description being written — a new task's or while editing one — asks the AI for a clearer
+version once there is a title and a few sentences. It keeps every fact, link and mention and invents nothing; the
+version shows below the editor: **Use this version** or **Keep mine**. When creating a task in a pipe, tick **Improve
+it with the AI once created** to open the assistant on it right away.
 
 It follows general rules, then those of the pipe's type and of the task's type ([models](/guide/models) can set
 them). Built in: development pipes get short, assertive titles that keep the decisions of the comments; user stories
@@ -70,8 +76,8 @@ Pipes, *My tasks* and the search filter by label and priority; pipes by points t
 
 ## Mentions
 
-Type `@` in a comment, a description or a refusal reason to mention someone: only people who can open the task are
-suggested. The person mentioned is told at once in the app, and by e-mail if they are not in the app then.
+Type `@` in a comment, a description or a refusal reason to mention someone — also while creating a task: only people
+who can open the task (or will, once it is made there) are suggested. The person mentioned is told at once in the app, and by e-mail if they are not in the app then.
 
 ## Dependencies
 
