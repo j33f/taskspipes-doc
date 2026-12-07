@@ -19,6 +19,8 @@ an administrator disabled stays disabled.
 
 The **Settings** tab manages the instance while it runs, without a restart:
 
+- **Instance** — its **language**, in which TasksPipes writes to people who chose none and whose browser it has not
+  seen yet (e-mails, reports, AI summaries); English by default, or `DEFAULT_LOCALE` (which then locks it);
 - **E-mail (SMTP)** — server, port, TLS, user, password, sender, and a *Send me a test e-mail* button;
 - **Outline** — on or off (off, Outline accounts are signed out and cannot sign in, their tasks stay), main server,
   its API address, other servers allowed, internal addresses, a single workspace, sign-in with an API key;

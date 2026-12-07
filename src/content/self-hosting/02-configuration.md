@@ -59,7 +59,7 @@ app. Those are `SMTP_*`, `MAIL_FROM`, `OUTLINE_*`, `ALLOW_API_KEY_LOGIN`, `ALLOW
 | --- | --- |
 | `REDIS_URL` | Redis holding the rate limit counters (the bundled one by default). |
 | `TIMEZONE`, `REPORT_HOUR` | Time zone and hour (18 by default) of the reports. |
-| `DEFAULT_LOCALE` | Language when neither the profile nor the browser gives one (`en`, `fr`, `es`…). |
+| `DEFAULT_LOCALE` | Language of the instance, when neither the profile nor the browser gives one (`en`, `fr`, `es`…): e-mails, reports and AI summaries of people who chose none and whose browser was never seen. Also in Administration › Settings › Instance; set here, it is locked there. |
 | `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT` | Push notification keys; derived from `APP_SECRET` by default. |
 | `WEBHOOK_ALLOW_PRIVATE` | `true` lets webhooks reach http and internal addresses. |
 | `SESSION_DAYS` | Session length, 30 days by default. |
