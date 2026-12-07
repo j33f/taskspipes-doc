@@ -14,7 +14,7 @@ Your name at the bottom of the sidebar opens the account menu:
 
 ## In Settings
 
-- **Language** — English, French, Spanish or Portuguese (Portugal and Brazil), following your browser unless chosen.
+- **Language** — English, French, Spanish or Portuguese (Portugal and Brazil), following your browser unless chosen. E-mails, reports and AI summaries come in that language too — when you follow your browser, in the one it had when you last opened TasksPipes.
 - **Theme** — automatic, light or dark.
 - **Profile** — the name and picture of accounts without Outline (Outline accounts use their Outline profile).
 - **Two-factor authentication** — for accounts without Outline, with Google Authenticator or any TOTP app.
