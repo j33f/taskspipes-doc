@@ -35,6 +35,9 @@ The **Settings** tab manages the instance while it runs, without a restart:
   **effort** (how much a model that thinks may think). *Test the connection* asks it a short question. An AI on an
   internal address, such as Ollama on the same machine, must be allowed explicitly. Confidential pipes are never sent
   to it. On a task, it [rewords and completes](/guide/tasks#ai-assistant) it and asks its questions; in the [search](/guide/search#ask-the-assistant), it answers questions about your tasks; in one's [daily report](/guide/reports#sum-up-my-day), it sums the day up.
+  When the AI fails (an error of its server, an answer that cannot be read), the server's log gets a line
+  `AI answer refused (…)` with the provider, model, HTTP status and the start of the answer, the key masked:
+  `docker compose logs app | grep "AI answer"`.
 
 A setting given by the server's environment (`.env`) wins and shows **locked**. Secrets are encrypted and never shown
 again: they can only be replaced or removed. A change that would leave you, or every administrator, unable to sign in
