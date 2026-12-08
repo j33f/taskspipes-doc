@@ -24,8 +24,8 @@ TasksPipes can run as several instances on one PostgreSQL database, behind a loa
 - live updates, and who has a page open, are shared between instances through PostgreSQL (`LISTEN`/`NOTIFY`);
 - instances starting together take turns to bring the database schema up to date.
 
-Give them all the same `APP_SECRET` and the same `REDIS_URL`. Health checks: `/livez` answers while the process runs,
-`/healthz` also reaches the database. One-click updates only apply to the Docker Compose setup. To run it on Kubernetes, see
+Give them all the same `APP_SECRET` and the same `REDIS_URL`. Health checks: `/live` answers while the process runs,
+`/health` also reaches the database. One-click updates only apply to the Docker Compose setup. To run it on Kubernetes, see
 [Kubernetes](/self-hosting/kubernetes); without containers, [Without Docker](/self-hosting/without-docker).
 
 ## Calendar feeds
