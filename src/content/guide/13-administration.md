@@ -15,6 +15,11 @@ again. An administrator cannot disable themselves or another administrator. Outl
 Outline are disabled on their own (*Disabled: suspended in Outline*) and come back once active there again; an account
 an administrator disabled stays disabled.
 
+**Allow e-mail sign-in**, on an Outline account, lets it also sign in with a link sent to its Outline address. It then
+keeps its access if it is suspended in Outline or leaves it (without Outline's documents when signed in by e-mail),
+and it can turn on two-factor authentication, which is then asked after Outline too. The *×* next to the address takes
+the e-mail sign-in back.
+
 ## Settings
 
 The **Settings** tab manages the instance while it runs, without a restart:
