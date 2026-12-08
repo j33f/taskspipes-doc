@@ -28,7 +28,7 @@ Each Outline server keeps its own people and teams: accounts of one server do no
 
 People without an Outline account can **create an account** from the sign-in page with just their e-mail address and
 a display name: a link sent by e-mail confirms the address and signs them in. They sign in with one-time links,
-can turn on **two-factor authentication** (TOTP, e.g. Google Authenticator), change their name and upload a profile
+can turn on **two-factor authentication** (a code from an app such as Google Authenticator, or a passkey), change their name and upload a profile
 picture. They have no access to Outline documents.
 
 With **company sign-in** (OpenID Connect) set up, people can also continue with your identity provider. The first
