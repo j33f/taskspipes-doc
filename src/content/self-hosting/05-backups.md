@@ -167,7 +167,7 @@ It shows what the backup holds and asks you to type `restore`. Then it:
 It keeps this server's `.env`, unless there is none, or you give `--with-config` — it then puts back the backup's
 (`.env`, `backup.env`, Caddy files; the replaced ones are kept as `*.before-restore`). When the backup was made with
 another `APP_SECRET`, it says so and offers to take the backup's: with another secret, people must sign in to Outline
-again and set up two-factor authentication anew.
+again and set up their code from an app anew (passkeys keep working).
 
 A backup made by a newer version of TasksPipes makes the instance move to that version first (the published image);
 built from the sources, update first (`taskspipes-update --version X`). An older backup is upgraded when the app

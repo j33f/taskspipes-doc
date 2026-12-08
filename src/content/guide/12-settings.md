@@ -17,7 +17,7 @@ Your name at the bottom of the sidebar opens the account menu:
 - **Language** — English, French, Spanish or Portuguese (Portugal and Brazil), following your browser unless chosen. E-mails, reports and AI summaries come in that language too — when you follow your browser, in the one it had when you last opened TasksPipes.
 - **Theme** — automatic, light or dark.
 - **Profile** — the name and picture of accounts without Outline (Outline accounts use their Outline profile).
-- **Two-factor authentication** — for accounts without Outline, with Google Authenticator or any TOTP app.
+- **Two-factor authentication** — for accounts without Outline: a code from Google Authenticator or any TOTP app, passkeys (Touch ID, Windows Hello, your phone, a security key), or both. It is asked at sign-in only once you turned one on; with both, you choose each time. Name each passkey to tell them apart; remove one you no longer use.
 - **Notifications** — by e-mail, per kind, and on this device (see [Notifications](/guide/notifications)).
 - **Invitations** — the people you invited, and requests to connect.
 - **Access tokens** — for scripts and other tools (see the [API](/integrations/api)).

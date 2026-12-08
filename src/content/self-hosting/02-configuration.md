@@ -14,7 +14,7 @@ app. Those are `SMTP_*`, `MAIL_FROM`, `OUTLINE_*`, `ALLOW_API_KEY_LOGIN`, `ALLOW
 
 | Variable | Purpose |
 | --- | --- |
-| `APP_URL` | Public URL of TasksPipes (OAuth callbacks, links in e-mails and calendars). |
+| `APP_URL` | Public URL of TasksPipes (OAuth callbacks, links in e-mails and calendars). Passkeys need it in `https://` (or `localhost`) and are bound to its host name: on another domain, people add them again. |
 | `APP_SECRET` | At least 32 characters. Encrypts tokens, secrets and settings in the database. |
 | `POSTGRES_PASSWORD` | Password of the bundled database (`DATABASE_URL` with a database of your own, whose account may create the `pgcrypto` and `unaccent` extensions). |
 | `APP_PORT`, `APP_BIND` | Port published on the host (3000) and its address (`127.0.0.1`). |
