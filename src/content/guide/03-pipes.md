@@ -53,7 +53,9 @@ the column holds more tasks. The limit only warns: it never blocks a move.
 A board can show one row of columns per **owner** (team pipes) or per **task type**; the choice is remembered in your
 browser. Dropping a task in another lane gives it that lane's owner or type.
 
-Above the board, filter tasks by text, label, priority, owner and task type, or show only yours.
+Above the board, filter tasks by text, label, priority, points, owner and task type, or show only yours. A filter
+shows up only when it can sort something out: a priority filter once a task has one, task types once there are
+several, owners once tasks have some; swimlanes likewise.
 
 The broom on the right of the text filter clears it in one click (Escape too). Once an administrator has
 [connected an AI](/guide/administration#settings), **Smart filter** (or Ctrl/⌘ + Enter in the field) asks it which
