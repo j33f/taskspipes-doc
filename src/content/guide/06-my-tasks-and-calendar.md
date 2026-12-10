@@ -7,6 +7,9 @@ description: My tasks gathers your work across every pipe, Next action suggests 
 
 **My tasks** lists everything assigned to you and still to do, across all pipes — grouped by state, by pipe or by
 priority, and filtered by text, label and priority.
+The broom in the text filter clears it, and **Smart filter** (with an AI connected) keeps the tasks that match
+what you typed by meaning, as [on a board](/guide/pipes#swimlanes-and-filters); tasks of confidential pipes are left
+out of it, and the page says how many.
 
 It can also show **someone else's tasks**: pick the person at the top of the page, or click a member's avatar on a
 team's page. You see what they still have to do among the tasks you can see yourself — their personal pipes stay
