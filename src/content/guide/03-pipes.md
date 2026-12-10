@@ -55,6 +55,12 @@ browser. Dropping a task in another lane gives it that lane's owner or type.
 
 Above the board, filter tasks by text, label, priority, owner and task type, or show only yours.
 
+The broom on the right of the text filter clears it in one click (Escape too). Once an administrator has
+[connected an AI](/guide/administration#settings), **Smart filter** (or Ctrl/⌘ + Enter in the field) asks it which
+tasks of the board match what you typed **by meaning** — synonyms, subject, owner, urgency, labels — and only those
+stay shown; typing again or the broom drops it. It is not offered in confidential or team-only pipes: the AI never
+sees them.
+
 ## Moving a pipe to a team
 
 A pipe started on your own can become a team's: in the sidebar, **drag it onto the team** and confirm. It moves there
