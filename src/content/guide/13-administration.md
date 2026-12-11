@@ -32,6 +32,11 @@ The **Settings** tab manages the instance while it runs, without a restart:
 - **Outline OAuth** — client id and secret, with the redirect URL to copy;
 - **Accounts without Outline** — sign-up, invitations by e-mail, and the **e-mail domains** allowed;
 - **Company sign-in (OpenID Connect)** — on or off, issuer, client, secret, button label, scopes, domains;
+- **Company sign-in (SAML 2.0)** — on or off, the provider's sign-in URL, entity ID and signing certificate, button
+  label, domains, with the entity ID and reply URL to give the provider (see [Sign-in](/self-hosting/sign-in));
+- **Provisioning (SCIM 2.0)** — the token the identity provider sends, with the base URL to give it;
+- **Slack and Mattermost** — Slack's signing secret and bot token, Mattermost's command tokens, with the addresses to
+  give them (see [Slack and Mattermost](/integrations/slack-mattermost));
 - **AI agents (MCP)** — whether people may connect AI assistants to their tasks (off by default; see
   [AI agents](/integrations/ai-agents));
 - **AI assistant** — the AI built into TasksPipes, one for the whole instance: a provider (Anthropic, OpenAI,

@@ -1,6 +1,6 @@
 ---
 title: Spaces and people
-description: Personal and team spaces in TasksPipes: Outline colleagues, accounts without Outline, e-mail invitations, connections and who can see whom.
+description: Personal and team spaces in TasksPipes: the overview of pipes and workload, Outline colleagues, accounts without Outline, e-mail invitations, connections and who can see whom.
 ---
 
 ## Spaces
@@ -12,6 +12,19 @@ least one admin. Team admins manage the team's name, members, roles and deletion
 A team has an **icon and a colour**, as pipes do: an icon (the same choices) or an emoji, shown on the team's colour —
 or the first letter of its name without one. Its admins change them from the team's avatar, at the top of its page,
 or in its settings.
+
+## Overview
+
+A space's page has an **Overview** tab, for its members: how each pipe is going and how much work each person holds.
+
+- **Pipes** — for each pipe, its tasks still open, overdue, blocked, due within 7 days and done in the last 90 days,
+  a progress bar, the points left and the next due date.
+- **Workload** — for each member (busiest first, then the tasks with no owner), the open tasks overdue, due this week
+  and in each of the five next weeks (shaded by how many), due later and with no due date, with their estimated time.
+
+Tick the pipes to count; the choice is remembered in your browser. The overview is also served by the
+[API](/integrations/api) (`GET /api/v1/spaces/{id}/portfolio`) and to [AI agents](/integrations/ai-agents)
+(`get_portfolio`, without confidential pipes).
 
 ## Outline colleagues
 

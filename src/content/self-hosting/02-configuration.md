@@ -8,7 +8,8 @@ TasksPipes is configured with environment variables, in `.env`.
 The e-mail, Outline and sign-in settings can also be managed in the app by an administrator (*Administration ›
 Settings*). A variable set here (and not empty) wins and shows locked there; leave it out to manage the setting in the
 app. Those are `SMTP_*`, `MAIL_FROM`, `OUTLINE_*`, `ALLOW_API_KEY_LOGIN`, `ALLOW_EMAIL_SIGNUP`,
-`ALLOW_EMAIL_INVITATIONS`, `EMAIL_DOMAINS`, `OIDC_*`, `MCP_ENABLED` and `AI_*`.
+`ALLOW_EMAIL_INVITATIONS`, `EMAIL_DOMAINS`, `OIDC_*`, `SAML_*`, `SCIM_TOKEN`, `SLACK_SIGNING_SECRET`, `SLACK_BOT_TOKEN`,
+`MATTERMOST_COMMAND_TOKENS`, `MCP_ENABLED` and `AI_*`.
 
 ## Essentials
 
@@ -52,6 +53,22 @@ app. Those are `SMTP_*`, `MAIL_FROM`, `OUTLINE_*`, `ALLOW_API_KEY_LOGIN`, `ALLOW
 | `OIDC_SCOPES` | Scopes asked; `openid email profile` by default. |
 | `OIDC_ALLOWED_DOMAINS` | E-mail domains allowed to sign in this way. |
 | `OIDC_ENABLED` | `false` turns it off while keeping its settings. |
+
+## Company sign-in (SAML) and provisioning (SCIM)
+
+| Variable | Purpose |
+| --- | --- |
+| `SAML_ENTRY_POINT`, `SAML_IDP_CERT` | The provider's single sign-on URL and its signing certificate (PEM or base64, several separated by commas). Off without them. See [Sign-in](/self-hosting/sign-in). |
+| `SAML_IDP_ISSUER` | Optional: the provider's entity ID, checked in its answers. |
+| `SAML_NAME`, `SAML_ALLOWED_DOMAINS`, `SAML_ENABLED` | Button label (default `SSO`), e-mail domains allowed (all by default), `false` to turn it off while keeping its settings. |
+| `SCIM_TOKEN` | Turns SCIM provisioning on: the bearer token the identity provider sends. |
+
+## Slack and Mattermost
+
+| Variable | Purpose |
+| --- | --- |
+| `SLACK_SIGNING_SECRET`, `SLACK_BOT_TOKEN` | The `/taskspipes` command, message shortcut and link previews in Slack (see [Slack and Mattermost](/integrations/slack-mattermost)). Off without the signing secret. |
+| `MATTERMOST_COMMAND_TOKENS` | The `/taskspipes` command in Mattermost: the token of each slash command, comma-separated. Off when empty. |
 
 ## Everything else
 
