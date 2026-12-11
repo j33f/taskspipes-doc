@@ -1,6 +1,6 @@
 ---
 title: Pipes
-description: Pipes are kanban boards with a purpose: built-in or custom pipe types, typed tasks and fields, visibility, work in progress limits, swimlanes, moving a pipe to a team and archiving.
+description: Pipes are kanban boards with a purpose: built-in or custom pipe types, typed tasks and fields, visibility, the timeline, work in progress limits, swimlanes, moving a pipe to a team and archiving.
 ---
 
 Pipes are kanban boards with drag and drop: take a card anywhere, its title included, and drop it in another column.
@@ -42,6 +42,13 @@ Need another type? Design it in [Models](/guide/models).
 Pipe types offer task types with their own fields: short and long text, number, amount, date, link, e-mail, phone,
 choice list, multiple choices, checkbox, person, RNCP / RS qualification, Outline documents and files (50 MB max per
 file).
+
+## Timeline
+
+Every pipe's page has a **Timeline** view beside *Board* and *Agenda*. Each task with dates is a bar from its start
+date to its due date (a single day when it has only one), with arrows to the tasks it waits for — in red when it starts
+before they end. Members drag a bar to move it, or its ends to change its dates; on a phone the timeline is read only.
+Tasks with no date are counted under it. Pipes in [sprints](/guide/sprints) add their sprints to it.
 
 ## Work in progress limits
 

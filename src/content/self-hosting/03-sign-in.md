@@ -1,6 +1,6 @@
 ---
 title: Sign-in methods
-description: Set up sign-in for TasksPipes: Outline OAuth (recommended) or Outline API keys, e-mail accounts with sign-in links, and company sign-in with OpenID Connect.
+description: Set up sign-in for TasksPipes: Outline OAuth (recommended) or Outline API keys, e-mail accounts with sign-in links, and company sign-in with OpenID Connect or SAML 2.0, with SCIM provisioning.
 ---
 
 Each method below can be set in `.env` or, by an administrator, in **Administration › Settings**.
@@ -38,3 +38,31 @@ Any OpenID Connect provider works (Keycloak, Okta, Entra ID, Google Workspace, A
 
 The flow uses PKCE, and the ID token is checked against the provider's keys. An e-mail account with the same address
 is linked only when the provider vouches for it (`email_verified`).
+
+## Company sign-in (SAML 2.0)
+
+For Okta, Entra ID, Google Workspace, ADFS and other SAML identity providers, create a SAML 2.0 application there:
+
+- **Entity ID / audience**: `<APP_URL>/auth/saml/metadata` (the metadata is served there too);
+- **Reply URL (ACS)**: `<APP_URL>/auth/saml/acs` (HTTP-POST);
+- **NameID**: persistent, or the e-mail address (a transient one is refused: it changes at each sign-in);
+- **attributes**: `email` and `displayName` (or `firstName` and `lastName`); the usual names of Entra ID, Google and
+  ADFS are understood too;
+- sign the assertion with SHA-256.
+
+Then set its single sign-on URL and signing certificate in *Administration › Settings › Company sign-in (SAML 2.0)*
+(or `SAML_ENTRY_POINT` and `SAML_IDP_CERT`). Sign-in starts from TasksPipes only: the answer must be for the request
+this browser made, and an assertion is accepted once. People get a **Continue with …** button on the sign-in page.
+
+## Provisioning (SCIM 2.0)
+
+The identity provider can create, update and deactivate accounts, and turn its groups into teams. Set a long random
+token (`openssl rand -hex 32`) in *Administration › Settings › Provisioning (SCIM 2.0)* or `SCIM_TOKEN`, then in the
+provider's provisioning: base URL `<APP_URL>/scim/v2`, authentication *bearer token*, the token.
+
+- **Users**: `userName` is the e-mail address. A person deactivated or removed there is disabled here (*Disabled by
+  the identity provider* in *Administration › Accounts*), signed out, and enabled again if reactivated.
+- **Groups** become team spaces whose members follow the group. Deleting a group deletes its team when it holds no
+  task; otherwise the team stays, no longer managed by the provider.
+- Filters are `eq` on `userName`, `externalId`, `emails.value`, `displayName` or `id`; no bulk, sort or ETags; at
+  most 600 requests a minute per address.

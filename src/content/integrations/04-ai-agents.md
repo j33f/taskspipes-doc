@@ -67,6 +67,7 @@ can read this documentation, as shipped with the instance's version, to learn ho
 | `whoami` | Who the agent acts for, what it may do, and the permissions you did not give it | — |
 | `docs_contents`, `read_docs` | The documentation of the version your instance runs (how TasksPipes works), by section or by a few words | — |
 | `list_spaces`, `get_space` | Your spaces, their pipes, members and labels | — |
+| `get_portfolio` | A space's [overview](/guide/spaces-and-people#overview): how each pipe is going and each member's workload, without confidential pipes | — |
 | `get_pipe` | A pipe: its columns (with their status), the task types it offers and their fields, its tasks | — |
 | `my_tasks` | Your tasks still to do | — |
 | `agent_tasks` | The tasks you handed to the agent ("<your name> (MCP)"), still to do | — |

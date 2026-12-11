@@ -23,6 +23,10 @@ It covers your account, people, spaces, pipes and their tasks, your tasks, the c
 creating, changing, moving, sending and commenting tasks, dependencies and related tasks, labels, logged time, sub-tasks, and models
 (pipe and task types: `GET /catalog`, then `POST`, `PUT` and `DELETE` on `/catalog/pipe-types` and `/catalog/task-types`).
 
+Among them: a space's overview (`GET /api/v1/spaces/{id}/portfolio`), and a pipe's webhooks — `POST
+/api/v1/pipes/{id}/webhooks` creates one and returns it with its secret, `DELETE /api/v1/webhooks/{id}` removes it;
+existing webhooks are not listed, since the list holds their secrets. The [n8n node](/integrations/n8n) uses them.
+
 The **OpenAPI** description is at `/api/v1/openapi.json`, browsable at **`/api/v1/docs`** (Swagger UI) on your
 instance.
 
