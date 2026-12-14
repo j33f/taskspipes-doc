@@ -20,7 +20,7 @@ Answers are seen by you only.
 
 The first time, the command gives a link. Open it signed in to TasksPipes and confirm: your chat account is then
 linked to yours, and the command acts with your own rights, as in the app. Linked accounts are listed, and can be
-unlinked, in **Settings › Slack and Mattermost**.
+unlinked, in **Settings › Slack, Mattermost and Teams**. For Teams, see [Microsoft Teams](/integrations/teams).
 
 ## In Slack
 
@@ -33,7 +33,7 @@ Confidential tasks show only their number in the chat, and get no preview.
 
 ## Setting it up (administrators)
 
-*Administration › Settings › Slack and Mattermost* shows the addresses to use. Slack or Mattermost must be able to
+*Administration › Settings › Slack, Mattermost and Teams* shows the addresses to use. Slack or Mattermost must be able to
 reach the instance.
 
 **Slack**: create an app at [api.slack.com/apps](https://api.slack.com/apps) (*From scratch*), then:
