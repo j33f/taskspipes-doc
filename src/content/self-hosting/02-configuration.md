@@ -63,7 +63,7 @@ app. Those are `SMTP_*`, `MAIL_FROM`, `OUTLINE_*`, `ALLOW_API_KEY_LOGIN`, `ALLOW
 | `SAML_NAME`, `SAML_ALLOWED_DOMAINS`, `SAML_ENABLED` | Button label (default `SSO`), e-mail domains allowed (all by default), `false` to turn it off while keeping its settings. |
 | `SCIM_TOKEN` | Turns SCIM provisioning on: the bearer token the identity provider sends. |
 
-## Slack and Mattermost
+## Slack, Mattermost and Teams
 
 | Variable | Purpose |
 | --- | --- |
