@@ -69,6 +69,7 @@ app. Those are `SMTP_*`, `MAIL_FROM`, `OUTLINE_*`, `ALLOW_API_KEY_LOGIN`, `ALLOW
 | --- | --- |
 | `SLACK_SIGNING_SECRET`, `SLACK_BOT_TOKEN` | The `/taskspipes` command, message shortcut and link previews in Slack (see [Slack and Mattermost](/integrations/slack-mattermost)). Off without the signing secret. |
 | `MATTERMOST_COMMAND_TOKENS` | The `/taskspipes` command in Mattermost: the token of each slash command, comma-separated. Off when empty. |
+| `TEAMS_APP_ID`, `TEAMS_APP_PASSWORD`, `TEAMS_TENANT_ID` | The TasksPipes bot in Microsoft Teams: its Microsoft Entra app ID and client secret, and its tenant for a single-tenant bot (see [Microsoft Teams](/integrations/teams)). Off without the ID and the secret. |
 
 ## Everything else
 

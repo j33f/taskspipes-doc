@@ -21,7 +21,7 @@ Your name at the bottom of the sidebar opens the account menu:
 - **Notifications** — by e-mail, per kind, and on this device (see [Notifications](/guide/notifications)).
 - **Invitations** — the people you invited, and requests to connect.
 - **Access tokens** — for scripts and other tools (see the [API](/integrations/api)).
-- **Slack and Mattermost** — the chat accounts linked to yours for the `/taskspipes` command, to unlink them (see [Slack and Mattermost](/integrations/slack-mattermost)).
+- **Slack, Mattermost and Teams** — the chat accounts linked to yours for the `/taskspipes` command and the Teams bot, to unlink them (see [Slack and Mattermost](/integrations/slack-mattermost) and [Microsoft Teams](/integrations/teams)).
 - **AI agents (MCP)** — connect an AI assistant to your tasks, when the administrator allowed it (see [Connect an AI assistant](/guide/ai-assistant)).
 - **Sign-in** — how you sign in, and **merging another account of yours** into this one (an Outline account and an e-mail account, say): give its address, then open the link sent there. It shows both accounts and which one is kept (the Outline one, if any). Everything of the other — personal pipes and tasks, teams, comments, history, passkeys — moves to the kept account, which you then sign in to both ways. Two Outline accounts, or two company accounts, cannot be merged.
 - **Your data** — download it, or delete your account (see [Import and export](/guide/import-export)).
