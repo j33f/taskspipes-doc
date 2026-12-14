@@ -25,7 +25,7 @@ creating, changing, moving, sending and commenting tasks, dependencies and relat
 
 Among them: a space's overview (`GET /api/v1/spaces/{id}/portfolio`), and a pipe's webhooks — `POST
 /api/v1/pipes/{id}/webhooks` creates one and returns it with its secret, `DELETE /api/v1/webhooks/{id}` removes it;
-existing webhooks are not listed, since the list holds their secrets. The [n8n node](/integrations/n8n) uses them.
+existing webhooks are not listed, since the list holds their secrets. The [n8n node](/integrations/n8n) and the [Zapier and Make apps](/integrations/zapier-make) use them.
 
 The **OpenAPI** description is at `/api/v1/openapi.json`, browsable at **`/api/v1/docs`** (Swagger UI) on your
 instance.
