@@ -38,6 +38,8 @@ The **Settings** tab manages the instance while it runs, without a restart:
 - **Slack, Mattermost and Teams** — Slack's signing secret and bot token, Mattermost's command tokens, the Teams bot's
   app ID, secret and tenant, with the addresses to give them and the Teams app to download (see
   [Slack and Mattermost](/integrations/slack-mattermost) and [Microsoft Teams](/integrations/teams));
+- **Migration from Microsoft Planner** — the application that lets people sign in with Microsoft to bring their plans,
+  with the redirect URL to give it (see [Configuration](/self-hosting/configuration#microsoft-planner));
 - **AI agents (MCP)** — whether people may connect AI assistants to their tasks (off by default; see
   [AI agents](/integrations/ai-agents));
 - **AI assistant** — the AI built into TasksPipes, one for the whole instance: a provider (Anthropic, OpenAI,

@@ -12,6 +12,7 @@ description: Who can see and do what in TasksPipes, how confidential and team-on
 | Find a task with the search | whoever may see it |
 | Export a pipe's tasks | everyone who can see the pipe |
 | Import tasks into a pipe | members of the space holding the pipe |
+| Migrate projects from another tool into a space | members of the space; each person sees only their own migrations |
 | Be suggested in an @mention, be told of it | people who can open the task |
 | Make a task wait for another one | those who may edit the task, among the tasks they can open |
 | See a linked task one cannot open | its title and owner only; nothing of a confidential or team-only one |

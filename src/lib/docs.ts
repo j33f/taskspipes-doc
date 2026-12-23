@@ -17,6 +17,7 @@ export const DOC_URL = "https://doc.taskspipes.com";
 /** Sections of the sidebar, in order, by folder name. */
 export const SECTIONS: Record<string, string> = {
   guide: "Guide",
+  migration: "Migrating to TasksPipes",
   integrations: "Integrations",
   "self-hosting": "Self-hosting",
 };
