@@ -9,7 +9,7 @@ The e-mail, Outline and sign-in settings can also be managed in the app by an ad
 Settings*). A variable set here (and not empty) wins and shows locked there; leave it out to manage the setting in the
 app. Those are `SMTP_*`, `MAIL_FROM`, `OUTLINE_*`, `ALLOW_API_KEY_LOGIN`, `ALLOW_EMAIL_SIGNUP`,
 `ALLOW_EMAIL_INVITATIONS`, `EMAIL_DOMAINS`, `OIDC_*`, `SAML_*`, `SCIM_TOKEN`, `SLACK_SIGNING_SECRET`, `SLACK_BOT_TOKEN`,
-`MATTERMOST_COMMAND_TOKENS`, `MCP_ENABLED` and `AI_*`.
+`MATTERMOST_COMMAND_TOKENS`, `TEAMS_*`, `MICROSOFT_*`, `MCP_ENABLED` and `AI_*`.
 
 ## Essentials
 
@@ -71,6 +71,22 @@ app. Those are `SMTP_*`, `MAIL_FROM`, `OUTLINE_*`, `ALLOW_API_KEY_LOGIN`, `ALLOW
 | `MATTERMOST_COMMAND_TOKENS` | The `/taskspipes` command in Mattermost: the token of each slash command, comma-separated. Off when empty. |
 | `TEAMS_APP_ID`, `TEAMS_APP_PASSWORD`, `TEAMS_TENANT_ID` | The TasksPipes bot in Microsoft Teams: its Microsoft Entra app ID and client secret, and its tenant for a single-tenant bot (see [Microsoft Teams](/integrations/teams)). Off without the ID and the secret. |
 
+## Microsoft Planner
+
+People can migrate their plans [from Microsoft Planner](/migration/microsoft-planner) by signing in with Microsoft, once an
+application is registered. Optional: without it, they paste an access token or import an Excel file.
+
+1. In the [Microsoft Entra admin center](https://entra.microsoft.com), register an application, with the **Web** redirect URI
+   `APP_URL/auth/microsoft/callback`.
+2. Add the **delegated** permissions of Microsoft Graph `Tasks.Read`, `User.ReadBasic.All` and `Team.ReadBasic.All`. All
+   three only read; your organization may require an administrator's consent.
+3. Create a client secret, then set these variables, or fill in *Administration › Settings*.
+
+| Variable | Purpose |
+| --- | --- |
+| `MICROSOFT_CLIENT_ID`, `MICROSOFT_CLIENT_SECRET` | The application (client) ID and its secret. |
+| `MICROSOFT_TENANT_ID` | The directory (tenant) ID, for an application of one organization; empty for any organization. |
+
 ## Everything else
 
 | Variable | Purpose |
@@ -80,6 +96,7 @@ app. Those are `SMTP_*`, `MAIL_FROM`, `OUTLINE_*`, `ALLOW_API_KEY_LOGIN`, `ALLOW
 | `DEFAULT_LOCALE` | Language of the instance, when neither the profile nor the browser gives one (`en`, `fr`, `es`…): e-mails, reports and AI summaries of people who chose none and whose browser was never seen. Also in Administration › Settings › Instance; set here, it is locked there. |
 | `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT` | Push notification keys; derived from `APP_SECRET` by default. |
 | `WEBHOOK_ALLOW_PRIVATE` | `true` lets webhooks reach http and internal addresses. |
+| `MIGRATION_ALLOW_PRIVATE` | `true` lets migrations read a Jira Data Center on an internal network (https still required). Every member can then have the server call internal https addresses. Off by default. |
 | `SESSION_DAYS` | Session length, 30 days by default. |
 | `LOG_LEVEL` | `info` by default. |
 | `MCP_ENABLED` | `true` lets people connect [AI agents](/integrations/ai-agents) over MCP (`/mcp`). Off by default. |

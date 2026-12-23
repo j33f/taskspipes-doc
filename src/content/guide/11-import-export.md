@@ -3,7 +3,8 @@ title: Import and export
 description: Export a pipe to CSV or JSON, import tasks from a CSV file or a Trello board, and download all the data you hold in TasksPipes.
 ---
 
-**Export and import** is on a pipe's page.
+**Export and import** is on a pipe's page. To bring whole projects from another tool, with their columns, people and
+attachments, see [Migrating to TasksPipes](/migration/overview).
 
 ## Exporting a pipe
 

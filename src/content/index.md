@@ -11,6 +11,8 @@ your workspace kanban **pipes** with typed tasks, **incoming buckets** to hand w
 
 - **New to TasksPipes?** Read [Getting started](/guide/getting-started), then [Pipes](/guide/pipes) and
   [Tasks](/guide/tasks).
+- **Coming from another tool?** [Migrate](/migration/overview) from Trello, Jira, Asana, monday.com, ClickUp, Notion,
+  Linear, Todoist, Wrike, Microsoft Planner or a spreadsheet.
 - **Handing work over?** See [Incoming buckets](/guide/incoming).
 - **Connecting other tools?** See [GitHub and GitLab](/integrations/github-gitlab), [Webhooks and chat](/integrations/webhooks)
   the [public API](/integrations/api) and [AI agents](/integrations/ai-agents).
